@@ -1,0 +1,8 @@
+﻿.env
+.env.*
+!.env.example
+node_modules/
+shop.db
+shop.db-wal
+shop.db-shm
+database-backup/
